@@ -115,7 +115,8 @@
   .dm-shot { width: 760px; border-radius: 12px; border: 1px solid rgb(0 0 0 / .12); box-shadow: var(--u-shadow, 0 24px 48px -16px rgb(0 0 0 / .4)); }
   /* the tray panel at the size it reads from across the hero */
   @media (min-width: 1280px) { .dm-fly { zoom: 1.5; } .hero--split .at-corner { --ax: 32px !important; --ay: 32px !important; } }
-  @media (min-width: 1024px) and (max-width: 1279px) { .dm-fly { zoom: 1.2; } }
+  /* a small laptop's half-width media is barely wider than the panel: the panel nearer the corner */
+  @media (min-width: 1024px) and (max-width: 1279px) { .hero--split .at-corner { --ax: 24px !important; --ay: 32px !important; } }
   @media (min-width: 1024px) { #enhance .wrap > .grid { flex: 1 1 0; min-height: 0; } }
   /* the marquee row runs edge to edge under the app frame; its pause button sits under it on the right line */
   #apps { overflow-x: clip; }
