@@ -8,3 +8,5 @@ obj/
 TestResults/
 *.log
 .claude/launch.json
+site/.taste-skill/
+site/shots/
